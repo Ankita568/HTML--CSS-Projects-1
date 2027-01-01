@@ -1,0 +1,714 @@
+      *{
+		    padding:0;
+			margin:0;
+			color:white;
+			
+			
+		}
+	    header{
+			width:100%;
+			
+		}
+		.top-header{
+		 background: linear-gradient(to right, #03567c, #2e5c0d);
+
+		 height:60px;
+		 width:100%;
+		     
+		}
+		.header-text{
+		    margin-bottom:10px;
+		}
+		.fb{
+			height:20px;
+			width:20px;
+		}
+		.nav-ul{
+		    display:flex;
+			width:100%;
+			gap:10px;
+			list-style-type:none;
+			justify-content:space-between;
+			padding:0 0px;	
+		     
+		}
+		
+		.nav-ul ul{
+		    display:flex;
+			gap:10px;
+			margin-left:100px;
+			list-style-type:none;
+			
+		     
+	    }
+		.nav-ul > div >ul > li > a{
+			text-decoration:none;
+		}
+		
+		
+		.invert{
+		    filter:invert(1);
+		}
+		
+		.section-container{
+			display:flex;
+			
+			gap:30px;
+			justify-content:space-between;
+			
+		}
+		.text-container{
+		   text-align:center;
+		   padding:10px;
+		   margin:20px;
+		}
+		.text-container .p1{
+		   color:#2e3192;
+		   font-size:20px;
+		   font-weight: bold;
+		   margin:5px;
+		 
+		      
+		}
+		.text-container .p2{
+		  color:green;
+		  font-size:25px;
+		  font-weight:bold;
+		  margin:5px;
+		 
+		      
+		}
+		.image-container2{    
+		    padding:20px;    
+        }
+		
+		.image-container1 img{
+		      height:150px;
+			  width:150px;
+		      
+		}
+		.image-container2 img{
+		      height:100px;
+			  width:200px;
+		      
+		}
+		
+		.navsection{
+		    background: linear-gradient(to right, #03567c, #2e5c0d);
+			padding:0px 100px;
+			height:40px;
+			overflow:visible;
+			
+		       
+		    
+		}
+		.navsection ul{
+		   display:flex;
+		   gap:10px;
+		   justify-content:center;
+		   list-style-type:none;
+		}
+		.navsection ul li{
+		     font-size:20px;
+			 font-weight:bold;
+			 padding:10px;
+		}
+		.navsection ul li a{
+			text-decoration:none;
+		}
+		.navsection ul li select{
+			text-decoration:none;
+		     font-size:17px;
+			 font-weight:bold;
+			 background:transparent;
+			 border:none;
+
+			
+		}
+		.navsection ul li select:hover{
+			color:#8b8be1;
+		}
+		
+		.navsection ul li select option{
+			color:black;
+			line-height:5;
+		}
+		
+		
+		.navsection ul li a:hover{
+			 color:#8b8be1;
+			 
+		}
+		
+		.bcimage{
+		
+		    width:100%;
+			height:auto;
+		}
+		
+		.slider {
+			   position: relative;
+			   width: 100%;
+			   height: auto;
+		}
+		
+		.card-container{
+		     display: flex;
+			 gap: 20px;
+			 padding: 50px 0px;
+			     margin-top: -55px;
+		}
+		.card1-container{
+			background-color: #29583f;
+			height: 347px;
+			width: 450px;
+			position: relative;
+			left: 0px;
+			border-radius: 0 50px 50px 0;
+			
+		}
+		
+		.card{
+		    
+			width:250px;
+			padding:20px;
+			border-radius:5px;
+		}
+		.card p{
+		    font-size:20px;
+		}
+		.card-img-heading{
+		     display:flex;
+			 gap:10px;
+			 margin-bottom:20px;
+			 
+			 
+		  
+		 }
+		 .card-img-heading  img{
+		      width:40px;
+			  height:40px;
+		 }
+		 
+		 .card-img-heading h3{
+		       margin-top:10px;
+		 }
+		 .card1{
+		    margin-top: 52px;
+			margin-left: 150px;
+			box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+			background-color:  #29583f;
+		}
+		.card2{
+		     background-color:#72a23c
+		}
+		.card3{
+		     background-color:#1c487a;
+		}
+		.card4{
+		     background-color:#e98251;
+		}
+		.news-tour{
+			display:flex;
+			justify-content:center;
+			gap:50px;
+			margin:50px;
+			
+		}
+		.news-tour hr{
+			height: 2px;
+            background-color: gray;
+		}
+		
+		.news-video{
+			
+			
+		}
+		.news-video h1{
+			color:black;
+		}
+		
+		.notice-line{
+			border-top:1px solid black;
+		}
+		.news-image{
+			width:400px;
+			height:255px;
+			margin-top:20px;
+		}
+		.news-image1{
+			position: relative;
+			bottom: 121px;
+			right: 240px;
+		}
+		.school-news{
+			width:800px;
+			
+			height:300px;
+			
+		}
+		.school-news h1{
+			color:black;
+		}
+		.notice{
+			width: 753px;
+			box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+			padding: 25px;
+		}
+		.notice p{
+			line-height:2;
+			padding:2px;
+		}
+		.courses{
+			background-color:black;
+		}
+		.courses h1{
+			text-align:center;
+			font-size:50px;
+			padding:50px;
+		}
+		.business{
+			display:flex;
+			justify-content:space-between;
+			padding:15px 150px;
+			margin-bottom:100px;
+		}
+		
+		.business-card:hover{
+			 border-bottom: 2px solid red;
+			
+		}
+		.business-card img{
+			height:60px;
+			width:60px;
+			
+		}
+		
+		.business-card p{
+			font-size:25px;
+			font-weight:bold;
+		}
+		
+		.business-card{
+			background-color:gray;
+			width:150px;
+			padding:15px;
+			text-align:center;
+			border:2px solid black;
+		}
+		
+		.admission{
+			display:flex;
+			justify-content:space-between;
+			padding:10px 150px;
+			padding-bottom:100px;
+		}
+		.admission-details{
+			width:700px;
+			
+		}
+		.admission-details h2{
+			font-size:45px;
+			padding:10px 0;
+			
+			
+		}
+		.admission-details .p1{
+			font-size:22px;
+			
+		}
+
+        .admission-details .p2{
+			font-size:20px;
+			padding:10px 0;
+		}
+		#admission-apply{
+			background-color:#e98251;
+			color:white;
+			padding:15px 20px;
+			font-size:15px;
+			font-weight:bold;
+			width:150px;
+			margin-top:30px;
+			
+			border:2px solid #e98251;
+			
+		}
+		#admission-apply:hover{
+			color:#e98251;
+			border:2px solid #e98251;
+			background:transparent;
+		}
+		.board{
+			
+			display:flex;
+			
+			justify-content:space-between;
+			padding:100px 150px;
+		}
+		.board-image{
+			width: 477px;
+			
+			height: 300px;
+			padding-top: 100px;
+			padding-left: 50px;
+			background-image:url(https://cosse.in/img/about1.jpg);
+			
+			
+		}
+		.board-white{
+			
+		}
+		.board-image img{
+			    width: 477px;
+                height: 335px;
+        }
+		
+		.board-details{
+			width:600px; 
+			padding: 10px 50px;
+		}
+		.board-details h1{
+			font-size:40px;
+			color:#0c4b1a;
+		}
+		.board-details p{
+			font-size:17px;
+			color:black;
+			margin: 20px 0;
+			
+		}
+		
+		
+		.board-details button{
+			background-color: #8dad69;
+			padding: 13px 20px;
+			border: none;
+			width: 159px;
+			font-size: 15px;
+			font-weight: bold;
+			border-radius: 2px;
+			border: 2px solid #8dad69;
+		}
+		.board-details button:hover{
+			background:transparent;
+			border:2px solid #8dad69;
+			color:#8dad69;
+		}
+		
+		.campus{
+			
+			display:flex;
+			justify-content:center;
+			padding:50px 100px;
+			
+		}
+		.campus-left{
+			
+			width:400px;
+			padding:100px;
+			background-image:url(https://cosse.in/img/about1.jpg);
+			
+		}
+		.campus-image img{
+			width:560px;
+			height:300px;
+			position:relative;
+			top:10px;
+			left:50px;
+			
+		}
+		.campus-left button{
+			position:relative;
+			top:50px;
+			left:50px;
+			width:50px;
+			height:50px;
+			padding:10px;
+			border-radius:100%;
+			background:transparent;
+			color:white;
+			font-size:20px;
+			font-weight:bold;
+			border:2px solid white;	
+		}
+		
+		.campus-details{
+			background-color:#e2ecdd;
+			padding:50px 120px;
+			
+		}
+		.campus-h1{
+			color:#5e8c6b;
+			font-size:40px;
+			font-weight:bold;
+			margin:10px 0;
+			
+		}
+		.campus-p{
+			color:#5e8c6b;
+			font-size:20px;
+			margin:10px 0;
+			
+			
+		}
+		#playbutton{
+			color:#5e8c6b;
+			text-decoration:none;
+			
+		}
+		.campus-h3{
+			color:#5e8c6b;
+			font-size:30px;
+			margin:10px 0;
+			
+		}
+		
+		
+		.people-review-h1{
+			margin-left:200px;
+			color:green;
+			font-size:40px;
+			font-weight:bold;
+			
+			
+		}
+		.people-review-button{
+			display:flex;
+			justify-content:space-between;
+			padding: 15px 200px;
+			
+		}
+		.people-review-button button{
+			width:50px;
+			height:50px;
+			padding:10px;
+			border-radius:100%;
+			background:transparent;
+			color:white;
+			font-size:20px;
+			font-weight:bold;
+			color:black;
+			border:2px solid black;	
+			
+			
+		}
+		.review-next{
+			right:;
+		}
+		.review-container{
+			
+			display: flex;
+			justify-content: center;
+			padding: 50px;
+			
+			
+		}
+		.reviews{
+			background-color:#e7e7e7;
+			height:auto;
+			width:300px;
+			padding:20px;
+			margin:20px;
+			text-align:center;
+			border-radius:5px;
+		}
+		.review-image{
+			text-align:center;
+			
+		}
+		.reviews:hover .review-image img{
+			transform:scale(1.2);
+		}
+		
+		.review-image > img{
+			height:100px;
+			width:100px;
+			border-radius:100%;
+			transition:transform;
+			
+		}
+		.review-h3{
+			color:black;
+			font-weight:bold;
+			font-size:20px;
+			margin-top:20px;
+		}
+		.review-h3:hover{
+			color:blue;
+		}
+		.review-p{
+			color: #999595;
+			font-size:15px;
+			margin-top:20px;
+		}
+		.review-time{
+			color: #949494;
+			font-weight:bold;
+			font-size:15px;
+			margin-top:20px;
+		}
+		.review-link{
+			color: #2a99da;
+			text-decoration:none;
+			font-weight:bold;
+			font-size:15px;
+			
+		}
+		
+		.map{
+			padding:20px 220px;
+		}
+		.map > iframe{
+			
+			position: relative;
+			top: 84px;
+			width: 100%;
+			height: 300px;
+		}
+		
+		.footer{
+			background-color:#154235;
+		
+		}
+		.footer-top{
+			display:flex;
+			justify-content:space-between;
+			gap:40px;
+			padding-left:150px;
+			padding-right:20px;
+			padding-top:150px;
+			margin-bottom:10px;
+		}
+		.footer-image{
+			width:150px;
+			height:150px;
+			
+			
+		}
+		.footer-image > img {
+			width:180px;
+			height:180px;
+			
+		}
+		.footer-about{
+			width:350px;
+			padding-left:20px;
+			
+		}
+		.footer-about>p{
+			font-size:18px;
+			line-height:1.2;
+			margin-bottom:20px;
+		}
+		.footer-about > button{
+			background-color: #8dad69;
+			padding: 9px 10px;
+			border: none;
+			width: 118px;
+			font-size: 15px;
+			font-weight: bold;
+			border-radius: 4px;
+			border: 2px solid #8dad69;
+		}
+		.footer-about button:hover{
+			background:transparent;
+			border:2px solid #8dad69;
+			color:#8dad69;
+		}
+		.footer-link{
+			width:350px;
+		}
+		.footer-link > h1{
+			font-size:30px;
+			text-align:center;
+			margin-bottom:10px;
+			
+		}
+		.footer-ul{
+			display:flex;
+			justify-content:space-between;
+			
+		}
+		
+		.footer-ul > ul{
+			list-style-type:none;
+		}
+		.footer-ul > ul > li >{
+			
+		}
+		.footer-ul > ul > li > a{
+			text-decoration:none;
+			line-height:1.5;
+			font-size:18px;
+		}
+		.footer-ul > ul > li > a:hover{
+			color:mediumseagreen;
+		}
+		.footer-address{
+			width:400px;
+			margin-right:40px;
+		}
+		.footer-address-location{
+			display:flex;
+			gap:15px;
+			
+		}
+		
+		.footer-address-location > div > img{
+			height:20px;
+			width:20px;
+			border:2px solid white;
+			padding:10px;
+			line-height:2;
+		}
+		.footer-address-location > div >p{
+			font-size:18px;
+			line-height:1.6;
+			
+			
+		}
+		
+		.footer-bottom{
+			text-align:center;
+			padding:50px;
+		}
+		.footer-bottom-images{
+			
+		   text-align:center;
+		}
+		.footer-bottom-images img{
+			height:20px;
+			width:20px;
+			padding:15px;
+			border:2px solid black;
+			filter:invert(1);
+			border-radius:100%;
+			text-align:center;
+			margin-bottom:15px;
+			
+		}
+		.footer-bottom > p{
+			font-size:20px;
+			
+		}
+		
+		.red{
+			color:red;
+		}
+		.black{
+			color:black;
+		}
+		
+		
+		
+		
+		
+	    
+
+		   
+
+				
+				
+
+			
